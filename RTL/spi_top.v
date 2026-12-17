@@ -1,4 +1,3 @@
-
 module spi_top (
     // APB interface
     input         PCLK,
